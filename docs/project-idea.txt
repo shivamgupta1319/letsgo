@@ -1,0 +1,25 @@
+Hey, I have a good startup idea and i want your help to build it. 
+
+I want to build a platform that can help people to find a cheap ride for there daily commute like ola, uber, and etc.
+But there is a difference in my idea is that it will be a peer to peer platform where people can offer rides to other people where they are going in the same direction and earn money from it.
+
+so my idea is very simple like take an example if i am going from panchyawala to jagatpura every day for my office then i can offer rides to other people who are going in the same direction and earn money from it.
+
+and if someone is looking for a ride from panchyawala to jagatpura then they can search for a ride and find a ride that is going in the same direction and book a ride.
+
+they we also allow riders to choose recurring rides like monday to friday and every weekend and every sunday or monday, or one time etc.
+
+And for payment i want user can upload there QR with there profile so any one can pay using any UPI app after the ride ends.
+
+we will also have a rating system where people can rate each other after the ride.
+
+we will also have a chat system where people can chat with each other before the ride.
+
+we will also have a notification system where people can get notifications about their rides.
+
+for tech stack i want to use expo becuase i am building an mobile application and for server i need to use nestjs and database i need to use postgresql using docker. and most important thing is that i want to use typescript as a language.
+for server I want you to follow this architecture and code standards: ./ARCHITECTURE.md
+
+and i already put the postgres-docker-compose.yml file in the root directory to create a db for this application.
+
+now i want you to understand all the requirements and create an md file which include the complete app flow and modules so its easy to implemment one by one.
